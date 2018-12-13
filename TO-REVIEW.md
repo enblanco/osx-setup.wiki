@@ -1,0 +1,1 @@
+https://sirlisko.com/blog/dotfiles-one-to-rule-them-all/

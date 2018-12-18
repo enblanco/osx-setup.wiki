@@ -85,6 +85,7 @@ If brew is installed.
 ```bash
 >>> which brew
 /usr/local/bin/brew
+```
 
 If brew is not installed.
 

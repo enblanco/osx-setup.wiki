@@ -78,9 +78,10 @@ https://derflounder.wordpress.com/2018/06/10/updated-xcode-command-line-tools-in
 * Homebrew 
 * Homebrew Cask
 * MAS - Mac App Store command line interface
+https://github.com/mas-cli/mas
 
 
-# 3. HOMEBREW
+# HOMEBREW
 
 ## How to tell if homebrew is installed on Mac OS X
 taken from https://stackoverflow.com/a/21655733

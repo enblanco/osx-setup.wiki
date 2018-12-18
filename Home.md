@@ -97,6 +97,7 @@ brew not found
 It works with all command line programs. Try which grep or which python. Since it tells you the program that you're running, it's helpful when debugging as well.
 
 
-also: https://stackoverflow.com/a/21578045 (probably more efficient & shell independent)
+## also: 
+https://stackoverflow.com/a/21578045 (probably more efficient & shell independent)
 
 `brew help`. If brew is there, you get output. If not, you get 'command not found'. If you need to check in a script, you can work out how to redirect output and check $?.

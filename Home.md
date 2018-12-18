@@ -1,7 +1,8 @@
 Welcome to the osx-setup wiki!
 
+# HOW-TOs & explanations:
 
-# How to Update macOS From the Command Line
+# 1. How to Update macOS From the Command Line
 TAKEN from https://www.macrumors.com/how-to/update-macos-terminal-command/
 CHECK ALSO: https://www.reddit.com/r/apple/comments/6obcur/lpt_update_your_mac_with_the_softwareupdate/
 
@@ -47,7 +48,7 @@ Using these commands, you'll be able to leave the update to download and continu
 As some users will no doubt be aware, there are several additional options that can be used in conjunction with the softwareupdate utility. For example, -schedule on/off enables/disables your Mac's scheduled background check for updates. More adventurous readers can use man softwareupdate and softwareupdate -h for a summary list of commands.
 
 
-# Installing Xcode Command Line Tools
+# 2. Installing Xcode Command Line Tools
 
 `xcode-select --install`
 
@@ -72,3 +73,30 @@ https://derflounder.wordpress.com/2018/06/10/updated-xcode-command-line-tools-in
 
 
 
+# 3. HOMEBREW
+
+## How to tell if homebrew is installed on Mac OS X
+taken from https://stackoverflow.com/a/21655733
+
+The standard way of figuring out if something is installed is to use which.
+
+If brew is installed.
+
+```bash
+>>> which brew
+/usr/local/bin/brew
+
+If brew is not installed.
+
+```bash
+>>> which brew
+brew not found
+```
+
+**Note**: The "not installed" message depends on your shell. zsh is shown above. **bash will just not print anything**. csh will say brew: Command not found. In the "installed" case, all shells will print the path.)
+It works with all command line programs. Try which grep or which python. Since it tells you the program that you're running, it's helpful when debugging as well.
+
+
+also: https://stackoverflow.com/a/21578045 (probably more efficient & shell independent)
+
+`brew help`. If brew is there, you get output. If not, you get 'command not found'. If you need to check in a script, you can work out how to redirect output and check $?.

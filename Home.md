@@ -72,6 +72,13 @@ from https://github.com/xamarin/xamarin-macios/issues/3908#issuecomment-38001564
 https://derflounder.wordpress.com/2018/06/10/updated-xcode-command-line-tools-installer-script-now-available/
 
 
+# Dealing with Apps...
+
+## how to automate app installation?
+* Homebrew 
+* Homebrew Cask
+* MAS - Mac App Store command line interface
+
 
 # 3. HOMEBREW
 
